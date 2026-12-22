@@ -28,14 +28,14 @@
 
 ### 📊 GitHub Stats
 <p align="left">
-<a href="https://github.com/YOUR_USERNAME">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515&hide=html,css" />
-</a>
+  <a href="https://github.com/mostafa-1234-mo">
+    <img height="150" src="https://github-readme-stats.vercel.app/api?username=mostafa-1234-mo&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafa-1234-mo&layout=compact&hide_border=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515&hide=html,css" />
+  </a>
 </p>
 
 ---
 
-### 📫 How to reach me:
-* **LinkedIn:** [Your LinkedIn Profile]
-* **University:** Innovation University, Faculty of Computers and Information.
+### 📫 Connect with me
+- **University:** Faculty of Computers and Information Technology, Innovation University
+- **LinkedIn:** [Mostafa Mahmoud](https://www.linkedin.com/in/mostafa-mahmoud-357415388/)
