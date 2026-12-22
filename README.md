@@ -10,6 +10,7 @@
 **Languages**
 ![C#](https://img.shields.io/badge/-C%23-000?&logo=c-sharp&logoColor=239120)
 ![C++](https://img.shields.io/badge/-C++-000?&logo=c%2b%2b&logoColor=00599C)
+![Python](https://img.shields.io/badge/-Python-151515?&logo=python&logoColor=3776AB)
 
 **Technologies & Frameworks**
 ![.NET](https://img.shields.io/badge/-.NET%20Windows%20Forms-000?&logo=.net&logoColor=512BD4)
