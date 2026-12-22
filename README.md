@@ -16,6 +16,14 @@
 ![.NET](https://img.shields.io/badge/-.NET%20Windows%20Forms-000?&logo=.net&logoColor=512BD4)
 ![Qt](https://img.shields.io/badge/-Qt%20Framework-000?&logo=Qt&logoColor=41CD52)
 ![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=github)
+![SQLite](https://img.shields.io/badge/-SQLite-151515?&logo=sqlite&logoColor=0F80CC)
+![SQL Server](https://img.shields.io/badge/-SQL%20Server%20(SSIS%2FSSAS%2FSSRS)-151515)
+![Power BI](https://img.shields.io/badge/-Power%20BI-151515)
+![Tableau](https://img.shields.io/badge/-Tableau-151515)
+![GHDL](https://img.shields.io/badge/-GHDL-151515)
+![n8n](https://img.shields.io/badge/-n8n%20AI%20Workflows-151515)
+![Git](https://img.shields.io/badge/-Git-151515?&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/-GitHub-151515?&logo=github&logoColor=white)
 
 ---
 
