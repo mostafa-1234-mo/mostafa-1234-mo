@@ -29,8 +29,8 @@
 
 ### 🚀 Projects
 
-#### 💻 Software Development & Simulation
-* [![](https://img.shields.io/badge/-⌨️%20Typing%20Trainer%20(C%23%20/%20Qt)-000)](https://github.com/YOUR_USERNAME/Typing-Trainer) - A speed training program developed with C# WinForms and C++.
+- [**Campus Navigation System**](https://github.com/mostafa-1234-mo/Campus-Navigation-System) *(Public · C++ / Qt)* — Desktop campus navigator (CF216) using manual Graph, Adjacency List, BFS & Stack data structures, SQLite persistence, and category-filtered map pins.
+- [**Zoo Management System**](https://github.com/mostafa-1234-mo/Zoo-Management-System) *(Public · C++ / Qt)* — Desktop management app with SQLite storage, role-based access, event logging, and PDF ticket generation.
 
 
 ---
