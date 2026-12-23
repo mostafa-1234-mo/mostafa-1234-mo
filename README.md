@@ -43,7 +43,3 @@
 </p>
 
 ---
-
-### 📫 Connect with me
-- **University:** Faculty of Computers and Information Technology, Innovation University
-- **LinkedIn:** [Mostafa Mahmoud](https://www.linkedin.com/in/mostafa-mahmoud-357415388/)
