@@ -1,9 +1,9 @@
-# Hi there, I'm Mostafa Mahmoud 👋
-### Computer Science Student @ Innovation University
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Mostafa%20Mahmoud&fontSize=70" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:151515,100:1e4620&height=200&section=header&text=Mostafa%20Mahmoud&fontSize=58&fontColor=79ff97" alt="Mostafa Mahmoud header banner" />
 </p>
+
+<h2 align="center">Hi there 👋</h2>
+<h3 align="center">Computer Science Student @ Innovation University</h3>
 
 ### 🛠 Languages & Tools
 
