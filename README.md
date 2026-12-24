@@ -26,14 +26,6 @@
 
 ---
 
-### 🚀 Projects
-
-- [**Campus Navigation System**](https://github.com/mostafa-1234-mo/Campus-Navigation-System) *(Public · C++ / Qt)* — Desktop campus navigator (CF216) using manual Graph, Adjacency List, BFS & Stack data structures, SQLite persistence, and category-filtered map pins.
-- [**Zoo Management System**](https://github.com/mostafa-1234-mo/Zoo-Management-System) *(Public · C++ / Qt)* — Desktop management app with SQLite storage, role-based access, event logging, and PDF ticket generation.
-
-
----
-
 ### 📊 GitHub Stats
 <p align="left">
   <a href="https://github.com/mostafa-1234-mo">
