@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:151515,100:1e4620&height=200&section=header&text=Mostafa%20Mahmoud&fontSize=58&fontColor=79ff97" alt="Mostafa Mahmoud header banner" />
-</p>
 
 <h3 align="center">Computer Science Student @ Innovation University</h3>
 
